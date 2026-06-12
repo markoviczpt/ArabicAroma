@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma Luxe - Premium Middle Eastern Scent Diffusers</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-gold: #d4af37;
+            --dark-bg: #1a1614;
+            --secondary-dark: #2d2520;
+            --accent-gold: #f4e4c1;
+            --text-light: #e8e3db;
+            --text-gold: #c9a961;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-light);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            width: 100%;
+            background: rgba(26, 22, 20, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 1.5rem 5%;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        nav .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-gold);
+            letter-spacing: 3px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 3rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-gold);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--primary-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(26, 22, 20, 0.6), rgba(26, 22, 20, 0.7)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%232d2520" width="1200" height="800"/><circle cx="600" cy="400" r="300" fill="%231a1614" opacity="0.5"/></svg>');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 50% 50%, transparent 0%, rgba(26, 22, 20, 0.8) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            padding: 2rem;
+            animation: fadeInUp 1.5s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-size: 5rem;
+            color: var(--primary-gold);
+            margin-bottom: 1.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            color: var(--accent-gold);
+            margin-bottom: 3rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            background: linear-gradient(135deg, var(--primary-gold), #b8941f);
+            color: var(--dark-bg);
+            text-decoration: none;
+            font-weight: 600;
+            letter-spacing: 2px;
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            border: 2px solid var(--primary-gold);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: var(--primary-gold);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Section Styling */
+        section {
+            padding: 8rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 3.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-gold);
+            margin-bottom: 5rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+            margin-top: 4rem;
+        }
+
+        .about-text h3 {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 2rem;
+        }
+
+        .about-text p {
+            font-size: 1.1rem;
+            line-height: 2;
+            margin-bottom: 1.5rem;
+            color: var(--text-light);
+            opacity: 0.9;
+        }
+
+        .about-image {
+            height: 500px;
+            background: linear-gradient(135deg, var(--secondary-dark), var(--dark-bg));
+            border-radius: 10px;
+            border: 1px solid var(--primary-gold);
+            box-shadow: 0 20px 60px rgba(212, 175, 55, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            color: var(--primary-gold);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-image::before {
+            content: '✦';
+            position: absolute;
+            font-size: 15rem;
+            opacity: 0.1;
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        /* Products Section */
+        #products {
+            background: var(--secondary-dark);
+        }
+
+        .product-categories {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 6rem;
+        }
+
+        .category-card {
+            background: var(--dark-bg);
+            padding: 3rem;
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            transition: all 0.4s ease;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.2);
+            border-color: var(--primary-gold);
+        }
+
+        .category-card h3 {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 1.5rem;
+        }
+
+        .category-card p {
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+            margin-top: 4rem;
+        }
+
+        .product-card {
+            background: var(--dark-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(212, 175, 55, 0.3);
+            border-color: var(--primary-gold);
+        }
+
+        .product-image {
+            height: 300px;
+            background: linear-gradient(135deg, var(--secondary-dark), #3a3129);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            animation: pulse 3s ease infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(0.8); opacity: 0; }
+            50% { transform: scale(1); opacity: 1; }
+        }
+
+        .product-info {
+            padding: 2rem;
+        }
+
+        .product-info h4 {
+            font-size: 1.8rem;
+            color: var(--primary-gold);
+            margin-bottom: 1rem;
+        }
+
+        .product-info p {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+            opacity: 0.85;
+        }
+
+        .product-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-features li {
+            padding: 0.5rem 0;
+            font-size: 0.9rem;
+            opacity: 0.8;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .product-features li::before {
+            content: '✦ ';
+            color: var(--primary-gold);
+            margin-right: 0.5rem;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            color: var(--primary-gold);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .inquiry-btn {
+            width: 100%;
+            padding: 1rem;
+            background: transparent;
+            color: var(--primary-gold);
+            border: 2px solid var(--primary-gold);
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .inquiry-btn:hover {
+            background: var(--primary-gold);
+            color: var(--dark-bg);
+        }
+
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+
+        .gallery-item {
+            height: 350px;
+            background: linear-gradient(135deg, var(--secondary-dark), #3a3129);
+            border-radius: 10px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            transition: all 0.4s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, rgba(212, 175, 55, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .gallery-item:hover::after {
+            opacity: 1;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Contact Section */
+        #contact {
+            background: var(--secondary-dark);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            margin-top: 4rem;
+        }
+
+        .contact-info {
+            padding: 2rem 0;
+        }
+
+        .contact-info h3 {
+            font-size: 2.5rem;
+            color: var(--primary-gold);
+            margin-bottom: 2rem;
+        }
+
+        .info-item {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--dark-bg);
+            border-radius: 10px;
+            border-left: 3px solid var(--primary-gold);
+        }
+
+        .info-item h4 {
+            color: var(--primary-gold);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .info-item p {
+            opacity: 0.9;
+            font-size: 1rem;
+        }
+
+        .contact-form {
+            background: var(--dark-bg);
+            padding: 3rem;
+            border-radius: 15px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--primary-gold);
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            background: var(--secondary-dark);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 5px;
+            color: var(--text-light);
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-gold);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: linear-gradient(135deg, var(--primary-gold), #b8941f);
+            color: var(--dark-bg);
+            border: none;
+            border-radius: 50px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-transform: uppercase;
+            font-size: 1rem;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-bg);
+            border-top: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 4rem 5%;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-gold);
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+
+        .social-icons a {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid var(--primary-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-gold);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.3rem;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary-gold);
+            color: var(--dark-bg);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            margin-top: 2rem;
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--primary-gold);
+            font-size: 2rem;
+            cursor: pointer;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(26, 22, 20, 0.98);
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1.5rem;
+                border-top: 1px solid rgba(212, 175, 55, 0.2);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .about-content,
+            .contact-container,
+            .product-categories {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .section-title {
+                font-size: 2.5rem;
+            }
+
+            section {
+                padding: 5rem 5%;
+            }
+
+            .products-grid,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Decorative Elements */
+        .ornament {
+            text-align: center;
+            color: var(--primary-gold);
+            font-size: 2rem;
+            margin: 3rem 0;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">AROMA LUXE</a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#products">PRODUCTS</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#contact">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Essence of the Orient</h1>
+            <p>Premium Middle Eastern Scent Diffusers & Aromatic Oils</p>
+            <a href="#products" class="cta-button">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">Our Heritage</h2>
+        <p class="section-subtitle">Bringing the timeless fragrances of the Middle East to the world</p>
+        
+        <div class="about-content fade-in">
+            <div class="about-text">
+                <h3>Crafted with Excellence</h3>
+                <p>For centuries, the Middle East has been renowned for its exquisite perfumes and aromatic traditions. At Aroma Luxe, we honor this rich heritage by offering premium scent diffusers and authentic aromatic oils.</p>
+                
+                <p>Our professional-grade diffusers serve prestigious hotels, luxury shopping centers, and corporate environments worldwide, creating unforgettable olfactory experiences that elevate any space.</p>
+                
+                <p>We also provide elegant home collections featuring handcrafted stone vessels with aromatic reed diffusers, perfect for residences and offices seeking to embrace the mystique of Oriental fragrances.</p>
+            </div>
+            <div class="about-image">
+                <span>✦</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <h2 class="section-title">Our Collections</h2>
+        <p class="section-subtitle">Professional solutions and home luxuries</p>
+
+        <!-- Product Categories -->
+        <div class="product-categories fade-in">
+            <div class="category-card">
+                <h3>Professional Series</h3>
+                <p>Industrial-grade scent diffusion systems designed for hotels, shopping malls, corporate offices, and commercial spaces. Our machines deliver consistent, luxurious fragrances across large areas with customizable intensity and scheduling.</p>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Large Coverage Area</li>
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Smart Control Systems</li>
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Maintenance & Service Included</li>
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Custom Fragrance Blending</li>
+                </ul>
+            </div>
+
+            <div class="category-card">
+                <h3>Home Collection</h3>
+                <p>Elegant stone vessels paired with authentic Middle Eastern aromatic oils and reed diffusers. Perfect for homes, boutique offices, and personal spaces. Each piece is a work of art that brings warmth and sophistication to your environment.</p>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Handcrafted Stone Vessels</li>
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Premium Reed Diffusers</li>
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Authentic Middle Eastern Oils</li>
+                    <li style="padding: 0.5rem 0; opacity: 0.9;">✦ Long-Lasting Fragrances</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="ornament">✦ ◆ ✦</div>
+
+        <!-- Professional Products -->
+        <h3 style="text-align: center; font-size: 2.5rem; color: var(--primary-gold); margin: 4rem 0 3rem;">Professional Diffusers</h3>
+        <div class="products-grid fade-in">
+            <!-- Large Diffuser -->
+            <div class="product-card">
+                <div class="product-image">🏛️</div>
+                <div class="product-info">
+                    <h4>Elite Pro - Large</h4>
+                    <p>Our flagship commercial diffuser designed for expansive spaces up to 5,000 sq ft. Ideal for hotel lobbies, shopping centers, and large corporate environments.</p>
+                    <ul class="product-features">
+                        <li>Coverage: Up to 5,000 sq ft</li>
+                        <li>Smart WiFi Control</li>
+                        <li>Programmable Scheduling</li>
+                        <li>Whisper-Quiet Operation</li>
+                        <li>1-Year Service Package</li>
+                    </ul>
+                    <div class="price">From $2,499</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Elite Pro - Large')">Request Quote</button>
+                </div>
+            </div>
+
+            <!-- Medium Diffuser -->
+            <div class="product-card">
+                <div class="product-image">🏢</div>
+                <div class="product-info">
+                    <h4>Prestige - Medium</h4>
+                    <p>Perfect for boutique hotels, office spaces, and retail stores. Delivers consistent fragrance across medium-sized areas with precision control.</p>
+                    <ul class="product-features">
+                        <li>Coverage: Up to 2,500 sq ft</li>
+                        <li>App-Controlled Settings</li>
+                        <li>Energy Efficient Design</li>
+                        <li>Easy Maintenance</li>
+                        <li>6-Month Service Package</li>
+                    </ul>
+                    <div class="price">From $1,499</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Prestige - Medium')">Request Quote</button>
+                </div>
+            </div>
+
+            <!-- Small Diffuser -->
+            <div class="product-card">
+                <div class="product-image">🏪</div>
+                <div class="product-info">
+                    <h4>Compact Pro - Small</h4>
+                    <p>Ideal for small businesses, meeting rooms, spas, and boutique spaces. Professional performance in a compact, elegant design.</p>
+                    <ul class="product-features">
+                        <li>Coverage: Up to 1,000 sq ft</li>
+                        <li>Manual & Timer Controls</li>
+                        <li>Sleek Modern Design</li>
+                        <li>Low Maintenance</li>
+                        <li>3-Month Service Package</li>
+                    </ul>
+                    <div class="price">From $899</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Compact Pro - Small')">Request Quote</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="ornament">✦ ◆ ✦</div>
+
+        <!-- Home Collection Products -->
+        <h3 style="text-align: center; font-size: 2.5rem; color: var(--primary-gold); margin: 4rem 0 3rem;">Home Collection</h3>
+        <div class="products-grid fade-in">
+            <!-- Stone Vessel Large -->
+            <div class="product-card">
+                <div class="product-image">🏺</div>
+                <div class="product-info">
+                    <h4>Royal Stone Vessel</h4>
+                    <p>Luxurious large stone vessel with premium aromatic oil and reed diffusers. A statement piece for grand living spaces and executive offices.</p>
+                    <ul class="product-features">
+                        <li>Handcrafted Natural Stone</li>
+                        <li>500ml Premium Oil Included</li>
+                        <li>10 Premium Reed Sticks</li>
+                        <li>Lasts 4-6 Months</li>
+                        <li>Gift Packaging Available</li>
+                    </ul>
+                    <div class="price">$189</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Royal Stone Vessel')">Add to Inquiry</button>
+                </div>
+            </div>
+
+            <!-- Stone Vessel Medium -->
+            <div class="product-card">
+                <div class="product-image">⚱️</div>
+                <div class="product-info">
+                    <h4>Essence Stone Vessel</h4>
+                    <p>Perfect for bedrooms, living rooms, and office spaces. Beautiful craftsmanship meets authentic Middle Eastern fragrances.</p>
+                    <ul class="product-features">
+                        <li>Artisan-Crafted Stone</li>
+                        <li>250ml Premium Oil Included</li>
+                        <li>8 Premium Reed Sticks</li>
+                        <li>Lasts 3-4 Months</li>
+                        <li>Multiple Scent Options</li>
+                    </ul>
+                    <div class="price">$119</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Essence Stone Vessel')">Add to Inquiry</button>
+                </div>
+            </div>
+
+            <!-- Stone Vessel Small -->
+            <div class="product-card">
+                <div class="product-image">🕉️</div>
+                <div class="product-info">
+                    <h4>Serenity Stone Vessel</h4>
+                    <p>Compact elegance for bathrooms, small offices, and personal spaces. Experience the luxury of Orient in any room.</p>
+                    <ul class="product-features">
+                        <li>Hand-Polished Stone</li>
+                        <li>100ml Premium Oil Included</li>
+                        <li>6 Premium Reed Sticks</li>
+                        <li>Lasts 2-3 Months</li>
+                        <li>Perfect Gift Option</li>
+                    </ul>
+                    <div class="price">$69</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Serenity Stone Vessel')">Add to Inquiry</button>
+                </div>
+            </div>
+
+            <!-- Aromatic Oils Set -->
+            <div class="product-card">
+                <div class="product-image">🌟</div>
+                <div class="product-info">
+                    <h4>Aromatic Oils Collection</h4>
+                    <p>Premium Middle Eastern aromatic oils collection. Available individually or as curated sets featuring our most beloved fragrances.</p>
+                    <ul class="product-features">
+                        <li>100% Authentic Ingredients</li>
+                        <li>Oud, Amber, Rose & More</li>
+                        <li>100ml or 250ml Bottles</li>
+                        <li>Refill Your Stone Vessels</li>
+                        <li>Gift Sets Available</li>
+                    </ul>
+                    <div class="price">From $45</div>
+                    <button class="inquiry-btn" onclick="openInquiry('Aromatic Oils Collection')">Add to Inquiry</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery">
+        <h2 class="section-title">Gallery</h2>
+        <p class="section-subtitle">Inspiration from our installations and collections</p>
+        
+        <div class="gallery-grid fade-in">
+            <div class="gallery-item">🏨</div>
+            <div class="gallery-item">🛍️</div>
+            <div class="gallery-item">🏛️</div>
+            <div class="gallery-item">🏠</div>
+            <div class="gallery-item">💼</div>
+            <div class="gallery-item">✨</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">Let's create an unforgettable sensory experience together</p>
+
+        <div class="contact-container fade-in">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                
+                <div class="info-item">
+                    <h4>International Sales</h4>
+                    <p>📧 sales@aromaluxe.com</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Professional Services</h4>
+                    <p>📧 commercial@aromaluxe.com</p>
+                    <p>📞 +1 (555) 123-4568</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Customer Support</h4>
+                    <p>📧 support@aromaluxe.com</p>
+                    <p>⏰ Mon-Fri: 9AM - 6PM EST</p>
+                </div>
+
+                <div class="info-item">
+                    <h4>Headquarters</h4>
+                    <p>📍 123 Luxury Avenue</p>
+                    <p>Dubai, United Arab Emirates</p>
+                </div>
+            </div>
+
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+
+                <div class="form-group">
+                    <label for="interest">I'm Interested In *</label>
+                    <select id="interest" name="interest" required>
+                        <option value="">Select an option</option>
+                        <option value="professional">Professional Diffusers</option>
+                        <option value="home">Home Collection</option>
+                        <option value="both">Both Collections</option>
+                        <option value="service">Maintenance & Service</option>
+                        <option value="other">Other Inquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="font-size: 2.5rem; margin-bottom: 2rem;">AROMA LUXE</div>
+            
+            <div class="footer-links">
+                <a href="#about">About Us</a>
+                <a href="#products">Products</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+            </div>
+
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+                <a href="#" aria-label="WhatsApp">💬</a>
+            </div>
+
+            <p class="copyright">
+                © 2024 Aroma Luxe. All Rights Reserved. | Bringing the Essence of the Orient to the World
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('navLinks').classList.remove('active');
+                }
+            });
+        });
+
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+
+        // Product Inquiry
+        function openInquiry(productName) {
+            const contactSection = document.getElementById('contact');
+            const messageField = document.getElementById('message');
+            
+            messageField.value = `I'm interested in: ${productName}\n\nPlease provide more information about pricing, availability, and delivery options.`;
+            
+            contactSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Form Submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            // Here you would typically send to your backend
+            console.log('Form submitted:', data);
+            
+            // Show success message
+            alert('Thank you for your inquiry! We will contact you within 24 hours.');
+            
+            // Reset form
+            event.target.reset();
+        }
+
+        // Navbar Background on Scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.style.background = 'rgba(26, 22, 20, 0.98)';
+            } else {
+                nav.style.background = 'rgba(26, 22, 20, 0.95)';
+            }
+        });
+    </script>
+</body>
+</html>
